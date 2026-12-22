@@ -1,0 +1,6 @@
+{
+  "name": "Vịnh Hừng Đông",
+  "description": "Game thế giới mở retro pixel thập niên 80 chơi offline, góc nhìn kép 2D/2.5D với cốt truyện hấp dẫn và nhiệm vụ đa dạng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
